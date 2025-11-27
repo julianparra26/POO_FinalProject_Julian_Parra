@@ -1,5 +1,5 @@
 # POO_FinalProject_Julian_Parra
-# 📽️ Sistema de Alquiler de Películas
+# Sistema de Alquiler de Películas
 
 ## 1. Información del Proyecto
 
