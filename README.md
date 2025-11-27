@@ -13,7 +13,7 @@
 
 ## 2. Integrantes del Equipo
 
-- **Estudiante :** JULIAN SANTIAGO PARRA– Código: 55307  
+- **Estudiante :** JULIAN SANTIAGO PARRA – Código: 55307  
  
 
 ---
@@ -38,13 +38,11 @@ La aplicación maneja todos los datos en memoria usando **ArrayList**, y guarda 
 
 El proyecto está organizado por capas siguiendo las instrucciones:
 
----
-src/
-├── ui/ → Interfaz de usuario (menú de consola)---
-├── domain/ → Clases del modelo y lógica del negocio---
-└── data/ → Manejo de archivos y serialización---
+- **src/**
+  - **ui/** → Interfaz de usuario (menú de consola)
+  - **domain/** → Clases del modelo y lógica del negocio
+  - **data/** → Manejo de archivos y serialización
 
----
 
 ### 4.1 Paquete `ui`
 
@@ -101,8 +99,6 @@ Contiene las clases del **modelo** (entidades) y **lógica del negocio**:
     - Devolver una película  
     - Devolver todas  
     - Calcular totales  
-
-Todas estas clases están documentadas en inglés como lo exige el proyecto.
 
 ### 4.3 Paquete `data`
 
@@ -187,6 +183,9 @@ public class Main {
         menu.show();
     }
 }
+´´´ Esta clase permite llamar el main donde se encuentra la consola.
+
+Todos 
 
 
 
